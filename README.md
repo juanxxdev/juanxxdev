@@ -1,61 +1,57 @@
 
 <div align="center">
 
-# JUAN MATHEUS
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1000&color=36E58A&center=true&vCenter=true&width=600&lines=JUAN+MATHEUS;DEVELOPER+IN+PROGRESS;BUILDING+THE+FUTURE." />
 
-### `DEVELOPER IN PROGRESS`
+<p>
+  <b>Technology enthusiast · Developer · Entrepreneur</b>
+</p>
 
-**Building ideas. Creating solutions. Shaping the future.**
-
-<img src="https://img.shields.io/badge/STATUS-LEARNING-111111?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FOCUS-TECHNOLOGY-111111?style=for-the-badge" />
+<img src="https://img.shields.io/badge/BASED_IN-PORTUGAL-111111?style=for-the-badge&labelColor=111111&color=36E58A" />
+<img src="https://img.shields.io/badge/FOCUS-INNOVATION-111111?style=for-the-badge&labelColor=111111&color=36E58A" />
 
 </div>
 
 ---
 
-## ABOUT ME
+## `01` — ABOUT ME
 
-```yaml
-Name: Juan Matheus
-Role: Aspiring Developer
-Interests:
-  - Software Development
-  - Artificial Intelligence
-  - Web Development
-  - Digital Innovation
+I'm Juan Matheus.
 
-Current Project: NORYQ
-Mindset: Learn. Build. Improve.
-```
+A developer in progress with a passion for technology, programming and innovation.
 
-## TECHNOLOGIES
+- Learning and improving every day.
+- Exploring software development and AI.
+- Building digital experiences.
+- Developing **NORYQ**.
+
+## `02` — TECH STACK
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,html,css,js,ts,react,github,vscode" />
+<img src="https://skillicons.dev/icons?i=java,python,html,css,ts,react,github,vscode&theme=dark" />
 
 </div>
 
-## CURRENT PROJECT
+## `03` — FEATURED PROJECT
 
 <div align="center">
 
 ### NORYQ
 
-**Digital Solutions & Technology**
+**DIGITAL SOLUTIONS & TECHNOLOGY**
 
-Building digital experiences and exploring innovative solutions for businesses.
+Creating modern websites, intelligent solutions and digital systems for businesses.
 
 </div>
 
-## GITHUB STATISTICS
+## `04` — GITHUB ACTIVITY
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=juanxxdev&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=999999&icon_color=ffffff" />
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=juanxxdev&show_icons=true&hide_border=true&bg_color=080B0A&title_color=36E58A&icon_color=36E58A&text_color=FFFFFF" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juanxxdev&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=999999" />
+<img width="95%" src="https://streak-stats.demolab.com?user=juanxxdev&hide_border=true&background=080B0A&ring=36E58A&fire=36E58A&currStreakLabel=36E58A&sideLabels=FFFFFF&dates=888888" />
 
 </div>
 
@@ -63,8 +59,8 @@ Building digital experiences and exploring innovative solutions for businesses.
 
 <div align="center">
 
-### THINK. BUILD. CREATE.
+### `THINK. CREATE. INNOVATE.`
 
-*Always learning. Always improving.*
+<img src="https://img.shields.io/badge/NEVER_STOP_BUILDING-080B0A?style=for-the-badge&labelColor=080B0A&color=36E58A" />
 
 </div>
